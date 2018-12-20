@@ -1,4 +1,4 @@
-##chuyển đổi ký tự tiếng Anh Nhật Bản sang tiếng Anh bình thường
+## chuyển đổi ký tự tiếng Anh Nhật Bản sang tiếng Anh bình thường
 ```
 $str = "Ｇａｍｅ some other text by ヴィックサ";
         $str = preg_replace_callback(
